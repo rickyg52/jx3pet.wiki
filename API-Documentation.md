@@ -1,20 +1,48 @@
 # 区服
 ## GET /api/servers 
-返回：所有区服及开服信息
+返回：所有区服
 
-`{} `
+`[
+  {
+    "region": "电信七区",
+    "servers": [
+      {
+        "name": "一苇渡江",
+        "id": 1
+      },
+      {
+        "name": "情深似海",
+        "id": 2
+      }
+]`
 
 ## GET /api/servers/:id
 返回：区服及开服信息
 
-`{} `
+`[
+  {
+    "region": "电信七区",
+    "servers": [
+      {
+        "name": "一苇渡江",
+        "id": 1
+      },
+      {
+        "name": "情深似海",
+        "id": 2
+      }
+]`
 
 ## PUT /api/servers/show_by_name
 参数：name=服务器名 如：战无不胜
 
 返回：区服信息及开服信息
 
-`{} `
+`{
+  "name": "战无不胜",
+  "id": 18,
+  "open": true
+} `
 
 #群
 ## PUT /api/groups/:group_num/last_triggers
@@ -22,7 +50,7 @@
 
 返回：群所属区服前N个宠物获取记录
 
-`{} `
+`[] `
 
 ## GET /api/groups/:group_num/all_in_cd
 返回：群所属区服所有在CD宠物
