@@ -112,3 +112,5 @@
 # 记录CD
 :group_id ：群号， :pet_alias_id ：宠物别名/宠物名
 ## POST /api/groups/:group_id/pet_aliases/:pet_alias_id/pet_serendipities
+time: 10位时间戳
+reporter: 记录人QQ
