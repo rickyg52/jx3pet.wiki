@@ -80,6 +80,10 @@
 #宠物
 :group_id : 群号， :id : 宠物别名/宠物名
 
+## GET /api/pets/:id
+
+返回： 宠物CD
+
 ## PUT /api/groups/:group_id/pet_aliases/:id/previous_cd
 
 参数：count=查询记录数
