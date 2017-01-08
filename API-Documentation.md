@@ -80,7 +80,7 @@
 #宠物
 :group_id : 群号， :id : 宠物别名/宠物名
 
-## GET /api/pets/:id
+## GET /api/groups/:group_id/pets/:id
 
 返回： 宠物CD
 
