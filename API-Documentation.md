@@ -79,11 +79,11 @@
 #宠物
 :server_id: 服务器编号， :id : 宠物别名/宠物名
 
-## GET /api/groups/:group_id/pets/:id
+## GET /api/servers/:server_id/pets/:id
 
 返回： 宠物CD
 
-## PUT /api/groups/:group_id/pet_aliases/:id/previous_cd
+## PUT /api/servers/:server_id/pet_aliases/:id/previous_cd
 
 参数：count=查询记录数
 
