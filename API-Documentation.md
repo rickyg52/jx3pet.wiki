@@ -77,7 +77,7 @@
 `{'format': 格式}`
 
 #宠物
-:group_id : 群号， :id : 宠物别名/宠物名
+:server_id: 服务器编号， :id : 宠物别名/宠物名
 
 ## GET /api/groups/:group_id/pets/:id
 
@@ -90,8 +90,7 @@
 返回：该宠物在群所属区服前N次触发
 
 `{ pet: '捉妖记', history: [ time: , timestamp: , reporter: ] }`
-
-## GET /api/groups/:group_id/pet_aliases/:id/status
+## GET /api/servers/:server_id/pet_aliases/:id/status
 返回：该宠物在在群所属区服的状态
 
 `{
@@ -104,7 +103,7 @@
      status: true
      }`
 
-## GET /api/groups/:group_id/pet_aliases
+## GET /api/servers/:server_id/pet_aliases
 返回：该宠物在在群所属区服的状态
 
 `[{ 
