@@ -44,6 +44,23 @@
   "open": true
 } `
 
+## PUT /api/servers/:server_id/last_triggers
+参数：count=查询记录数
+
+返回：群所属区服前N个宠物获取记录
+
+`[{time: , timestamp: , reporter: 5499174, diff: { hour:, minutes: }] `
+
+## GET /api/servers/:server_id/all_in_cd
+返回：群所属区服所有在CD宠物
+
+`[{time: , timestamp: , reporter: 5499174, diff: { hour:, minutes: }]`
+
+## GET /api/servers/:server_id/all_aliases
+返回：本群所有绑定的宠物别名
+
+`[{ pet: '捉妖记', alias: '酒客' }]`
+
 #群
 ## GET /api/groups/
 
@@ -53,24 +70,6 @@
     "num": ,
     "server":
   }]`
-
-
-## PUT /api/groups/:group_num/last_triggers
-参数：count=查询记录数
-
-返回：群所属区服前N个宠物获取记录
-
-`[{time: , timestamp: , reporter: 5499174, diff: { hour:, minutes: }] `
-
-## GET /api/groups/:group_num/all_in_cd
-返回：群所属区服所有在CD宠物
-
-`[{time: , timestamp: , reporter: 5499174, diff: { hour:, minutes: }]`
-
-## GET /api/groups/:group_num/all_aliases
-返回：本群所有绑定的宠物别名
-
-`[{ pet: '捉妖记', alias: '酒客' }]`
 
 ## GET /api/groups/:group_num/format
 返回：本群宠物记录格式，{time}替换时间 {event}替换宠物名 例如：`{time} {event} {502}`
